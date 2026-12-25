@@ -2,7 +2,7 @@
   "name": "blackboard-themepack",
   "displayName": "Blackboard Theme Pack",
   "description": "It's a theme pack for VS Code called \"Blackboard Theme Pack\".",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "publisher": "gesslar",
   "license": "0BSD",
   "engines": {
