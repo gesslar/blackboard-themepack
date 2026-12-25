@@ -294,7 +294,7 @@ theme:
       focusOutline: $std.outline.strong
       focusAndSelectionOutline: $std.outline.strong
       hoverForeground: $control.fg.hover
-      hoverBackground: $control.bg.hover
+      hoverBackground: fade($control.bg.secondary.hover, 0.65)
       dropBackground: $std.bg.drop
       dropBetweenBackground: solidify($std.bg.accent.base, .25)
       highlightForeground: $std.fg.accent.secondary
@@ -925,11 +925,11 @@ theme:
     textCodeBlock:
       background: $std.bg.accent.whisper
     textLink:
-      foreground: $std.fg.accent.secondary
-      activeForeground: $accent.secondary
+      foreground: lighten($std.fg.accent.secondary, 15)
+      activeForeground: $std.fg.accent.secondary
     textPreformat:
-      foreground: $std.fg.base
-      background: darken($std.bg.accent.secondary, 25)
+      foreground: lighten($std.fg.accent.secondary, 35)
+      background: darken($std.bg.accent.secondary, 35)
     textSeparator:
       foreground: $std.fg.secondary
 
