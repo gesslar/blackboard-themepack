@@ -77,7 +77,7 @@
     "id": "blackboard-theme"
   },
   "devDependencies": {
-    "@gesslar/toolkit": "^6.0.4",
+    "@gesslar/toolkit": "^6.0.6",
     "@gesslar/uglier": "^2.4.2",
     "@vscode/vsce": "^4.1.1",
     "eslint": "^10.17.0",
